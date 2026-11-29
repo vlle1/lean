@@ -1,0 +1,10 @@
+name = "bold_play"
+version = "0.1.0"
+defaultTargets = ["bold_play"]
+
+[[lean_lib]]
+name = "BoldPlay"
+
+[[lean_exe]]
+name = "bold_play"
+root = "Main"
